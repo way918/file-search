@@ -1,0 +1,31 @@
+site:
+  name: 部门文件检索系统
+  subtitle: 高效 · 精准 · 便捷
+server:
+  host: 0.0.0.0
+  port: 8080
+  debug: true
+database:
+  url: sqlite:///./data/file_search.db
+auth:
+  secret_key: dev-secret-key-change-in-production-please!!
+  algorithm: HS256
+  token_expire_minutes: 480
+admin:
+  username: admin
+  password: admin123
+  display_name: 系统管理员
+file_storage:
+  root: D:\文件\file-search-tool\data\files
+  index_dir: ./data/index
+  supported_formats: pdf,doc,docx,xls,xlsx,ppt,pptx,txt,md,csv,py,java,js,ts,html,css,xml,json,yaml,yml,caj
+  max_file_size_mb: 50
+  encoding_fallbacks: utf-8,gbk,gb2312,gb18030,latin-1
+search_types:
+- 规范标准
+- 案例汇编
+- 技术文档
+- 规章制度
+- 培训资料
+- 合同协议
+- 其他
